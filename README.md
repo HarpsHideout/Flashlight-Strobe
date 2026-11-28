@@ -1,4 +1,4 @@
-# Harps-Flashlight
+# Harps-Flashlight Strobe
 A lightweight FiveM resource that adds a tactical strobe mode to weapon-mounted flashlights using GTA's native flashlight system.
 
 ## Features
